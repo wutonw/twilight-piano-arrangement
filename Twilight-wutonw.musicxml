@@ -19597,7 +19597,7 @@
           <top-system-distance>70</top-system-distance>
           </system-layout>
         <staff-layout number="2">
-          <staff-distance>54.23</staff-distance>
+          <staff-distance>54.35</staff-distance>
           </staff-layout>
         </print>
       <harmony print-frame="no">
@@ -19720,7 +19720,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="76.48" default-y="-159.23">
+      <note default-x="76.48" default-y="-159.35">
         <pitch>
           <step>B</step>
           <alter>-1</alter>
@@ -19732,7 +19732,7 @@
         <stem>up</stem>
         <staff>2</staff>
         </note>
-      <note default-x="133.72" default-y="-139.23">
+      <note default-x="133.72" default-y="-139.35">
         <pitch>
           <step>F</step>
           <octave>2</octave>
@@ -19744,7 +19744,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="171.88" default-y="-124.23">
+      <note default-x="171.88" default-y="-124.35">
         <pitch>
           <step>B</step>
           <alter>-1</alter>
@@ -19769,7 +19769,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="200.5" default-y="-114.23">
+      <note default-x="200.5" default-y="-114.35">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -19780,7 +19780,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="257.74" default-y="-104.23">
+      <note default-x="257.74" default-y="-104.35">
         <pitch>
           <step>F</step>
           <octave>3</octave>
@@ -19791,7 +19791,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="257.74" default-y="-94.23">
+      <note default-x="257.74" default-y="-94.35">
         <chord/>
         <pitch>
           <step>A</step>
@@ -19917,7 +19917,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="12.5" default-y="-154.23">
+      <note default-x="12.5" default-y="-154.35">
         <pitch>
           <step>C</step>
           <octave>2</octave>
@@ -19929,7 +19929,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="41.12" default-y="-134.23">
+      <note default-x="41.12" default-y="-134.35">
         <pitch>
           <step>G</step>
           <octave>2</octave>
@@ -19941,7 +19941,7 @@
         <staff>2</staff>
         <beam number="1">end</beam>
         </note>
-      <note default-x="69.74" default-y="-119.23">
+      <note default-x="69.74" default-y="-119.35">
         <pitch>
           <step>C</step>
           <octave>3</octave>
@@ -19964,7 +19964,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="126.98" default-y="-109.23">
+      <note default-x="126.98" default-y="-109.35">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -19975,7 +19975,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="126.98" default-y="-99.23">
+      <note default-x="126.98" default-y="-99.35">
         <chord/>
         <pitch>
           <step>G</step>
@@ -19987,7 +19987,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="184.22" default-y="-119.23">
+      <note default-x="184.22" default-y="-119.35">
         <pitch>
           <step>C</step>
           <octave>3</octave>
@@ -19999,7 +19999,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="212.84" default-y="-134.23">
+      <note default-x="212.84" default-y="-134.35">
         <pitch>
           <step>G</step>
           <octave>2</octave>
@@ -20142,7 +20142,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="12.5" default-y="-149.23">
+      <note default-x="12.5" default-y="-149.35">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -20153,7 +20153,7 @@
         <stem>up</stem>
         <staff>2</staff>
         </note>
-      <note default-x="69.74" default-y="-129.23">
+      <note default-x="69.74" default-y="-129.35">
         <pitch>
           <step>A</step>
           <octave>2</octave>
@@ -20165,7 +20165,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="98.36" default-y="-114.23">
+      <note default-x="98.36" default-y="-114.35">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -20189,7 +20189,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="126.98" default-y="-104.23">
+      <note default-x="126.98" default-y="-104.35">
         <pitch>
           <step>F</step>
           <octave>3</octave>
@@ -20201,7 +20201,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="155.6" default-y="-94.23">
+      <note default-x="155.6" default-y="-94.35">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -20213,7 +20213,7 @@
         <staff>2</staff>
         <beam number="1">continue</beam>
         </note>
-      <note default-x="184.22" default-y="-119.23">
+      <note default-x="184.22" default-y="-119.35">
         <pitch>
           <step>C</step>
           <octave>3</octave>
@@ -20225,7 +20225,7 @@
         <staff>2</staff>
         <beam number="1">continue</beam>
         </note>
-      <note default-x="212.84" default-y="-129.23">
+      <note default-x="212.84" default-y="-129.35">
         <pitch>
           <step>A</step>
           <octave>2</octave>
@@ -20345,7 +20345,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="12.5" default-y="-139.23">
+      <note default-x="12.5" default-y="-139.35">
         <pitch>
           <step>F</step>
           <octave>2</octave>
@@ -20357,7 +20357,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="41.12" default-y="-119.23">
+      <note default-x="41.12" default-y="-119.35">
         <pitch>
           <step>C</step>
           <octave>3</octave>
@@ -20369,7 +20369,7 @@
         <staff>2</staff>
         <beam number="1">continue</beam>
         </note>
-      <note default-x="69.74" default-y="-104.23">
+      <note default-x="69.74" default-y="-104.35">
         <pitch>
           <step>F</step>
           <octave>3</octave>
@@ -20381,7 +20381,7 @@
         <staff>2</staff>
         <beam number="1">continue</beam>
         </note>
-      <note default-x="98.36" default-y="-94.23">
+      <note default-x="98.36" default-y="-94.35">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -20405,7 +20405,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="126.98" default-y="-104.23">
+      <note default-x="126.98" default-y="-104.35">
         <pitch>
           <step>F</step>
           <octave>3</octave>
@@ -20416,7 +20416,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="155.6" default-y="-119.23">
+      <note default-x="155.6" default-y="-119.35">
         <pitch>
           <step>C</step>
           <octave>3</octave>
@@ -20434,7 +20434,7 @@
         <offset sound="yes">-2</offset>
         <staff>2</staff>
         </direction>
-      <note default-x="198.53" default-y="-114.23">
+      <note default-x="198.53" default-y="-114.35">
         <rest/>
         <duration>2</duration>
         <voice>5</voice>
@@ -20452,10 +20452,10 @@
             <left-margin>0</left-margin>
             <right-margin>0</right-margin>
             </system-margins>
-          <system-distance>135.62</system-distance>
+          <system-distance>135.89</system-distance>
           </system-layout>
         <staff-layout number="2">
-          <staff-distance>55.71</staff-distance>
+          <staff-distance>54.35</staff-distance>
           </staff-layout>
         </print>
       <attributes>
@@ -20473,8 +20473,8 @@
         </harmony>
       <direction placement="below">
         <direction-type>
-          <dynamics default-x="-3.62" default-y="-51.29" relative-y="-20">
-            <ff/>
+          <dynamics default-x="-4.18" default-y="-54.12" relative-y="-20">
+            <f/>
             </dynamics>
           </direction-type>
         <staff>1</staff>
@@ -20609,7 +20609,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="132.09" default-y="-155.71">
+      <note default-x="132.09" default-y="-154.35">
         <pitch>
           <step>C</step>
           <alter>-1</alter>
@@ -20621,7 +20621,7 @@
         <stem>up</stem>
         <staff>2</staff>
         </note>
-      <note default-x="132.09" default-y="-120.71">
+      <note default-x="132.09" default-y="-119.35">
         <chord/>
         <pitch>
           <step>C</step>
@@ -20634,7 +20634,7 @@
         <stem>up</stem>
         <staff>2</staff>
         </note>
-      <note default-x="177.31" default-y="-135.71">
+      <note default-x="177.31" default-y="-134.35">
         <pitch>
           <step>G</step>
           <alter>-1</alter>
@@ -20647,7 +20647,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="207.47" default-y="-120.71">
+      <note default-x="207.47" default-y="-119.35">
         <pitch>
           <step>C</step>
           <alter>-1</alter>
@@ -20672,7 +20672,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="237.62" default-y="-110.71">
+      <note default-x="237.62" default-y="-109.35">
         <pitch>
           <step>E</step>
           <alter>-1</alter>
@@ -20684,7 +20684,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="237.62" default-y="-100.71">
+      <note default-x="237.62" default-y="-99.35">
         <chord/>
         <pitch>
           <step>G</step>
@@ -20697,7 +20697,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="282.84" default-y="-90.71">
+      <note default-x="282.84" default-y="-89.35">
         <pitch>
           <step>B</step>
           <alter>-1</alter>
@@ -20710,7 +20710,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="312.99" default-y="-100.71">
+      <note default-x="312.99" default-y="-99.35">
         <pitch>
           <step>G</step>
           <alter>-1</alter>
@@ -20910,7 +20910,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="12.5" default-y="-150.71">
+      <note default-x="12.5" default-y="-149.35">
         <pitch>
           <step>D</step>
           <alter>-1</alter>
@@ -20923,7 +20923,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="42.65" default-y="-130.71">
+      <note default-x="42.65" default-y="-129.35">
         <pitch>
           <step>A</step>
           <alter>-1</alter>
@@ -20936,7 +20936,7 @@
         <staff>2</staff>
         <beam number="1">end</beam>
         </note>
-      <note default-x="72.8" default-y="-115.71">
+      <note default-x="72.8" default-y="-114.35">
         <pitch>
           <step>D</step>
           <alter>-1</alter>
@@ -20960,7 +20960,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="133.1" default-y="-105.71">
+      <note default-x="133.1" default-y="-104.35">
         <pitch>
           <step>F</step>
           <octave>3</octave>
@@ -20972,7 +20972,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="163.26" default-y="-95.71">
+      <note default-x="163.26" default-y="-94.35">
         <pitch>
           <step>A</step>
           <alter>-1</alter>
@@ -20985,7 +20985,7 @@
         <staff>2</staff>
         <beam number="1">end</beam>
         </note>
-      <note default-x="193.41" default-y="-115.71">
+      <note default-x="193.41" default-y="-114.35">
         <pitch>
           <step>D</step>
           <alter>-1</alter>
@@ -21059,12 +21059,6 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         </note>
-      <direction placement="below">
-        <direction-type>
-          <wedge type="diminuendo" default-y="-68.11" relative-x="-10.19" number="1"/>
-          </direction-type>
-        <staff>1</staff>
-        </direction>
       <note default-x="72.8" default-y="-20">
         <pitch>
           <step>B</step>
@@ -21173,7 +21167,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="12.5" default-y="-145.71">
+      <note default-x="12.5" default-y="-144.35">
         <pitch>
           <step>E</step>
           <alter>-1</alter>
@@ -21185,7 +21179,7 @@
         <stem>up</stem>
         <staff>2</staff>
         </note>
-      <note default-x="12.5" default-y="-110.71">
+      <note default-x="12.5" default-y="-109.35">
         <chord/>
         <pitch>
           <step>E</step>
@@ -21198,7 +21192,7 @@
         <stem>up</stem>
         <staff>2</staff>
         </note>
-      <note default-x="72.8" default-y="-125.71">
+      <note default-x="72.8" default-y="-124.35">
         <pitch>
           <step>B</step>
           <alter>-1</alter>
@@ -21211,7 +21205,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="102.95" default-y="-110.71">
+      <note default-x="102.95" default-y="-109.35">
         <pitch>
           <step>E</step>
           <alter>-1</alter>
@@ -21236,7 +21230,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="133.1" default-y="-100.71">
+      <note default-x="133.1" default-y="-99.35">
         <pitch>
           <step>G</step>
           <alter>-1</alter>
@@ -21248,7 +21242,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="133.1" default-y="-90.71">
+      <note default-x="133.1" default-y="-89.35">
         <chord/>
         <pitch>
           <step>B</step>
@@ -21261,7 +21255,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="193.41" default-y="-115.71">
+      <note default-x="193.41" default-y="-114.35">
         <pitch>
           <step>D</step>
           <alter>-1</alter>
@@ -21274,7 +21268,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="223.56" default-y="-125.71">
+      <note default-x="223.56" default-y="-124.35">
         <pitch>
           <step>B</step>
           <alter>-1</alter>
@@ -21367,21 +21361,6 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         </note>
-      <direction placement="below">
-        <direction-type>
-          <wedge type="stop" spread="11.5" number="1"/>
-          </direction-type>
-        <staff>1</staff>
-        </direction>
-      <direction placement="below">
-        <direction-type>
-          <dynamics default-x="-4.18" default-y="-52.71" relative-y="-20">
-            <f/>
-            </dynamics>
-          </direction-type>
-        <staff>1</staff>
-        <sound dynamics="106.67"/>
-        </direction>
       <note default-x="133.1" default-y="-35">
         <pitch>
           <step>F</step>
@@ -21483,7 +21462,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="12.5" default-y="-135.71">
+      <note default-x="12.5" default-y="-134.35">
         <pitch>
           <step>G</step>
           <alter>-1</alter>
@@ -21496,7 +21475,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="42.65" default-y="-115.71">
+      <note default-x="42.65" default-y="-114.35">
         <pitch>
           <step>D</step>
           <alter>-1</alter>
@@ -21509,7 +21488,7 @@
         <staff>2</staff>
         <beam number="1">continue</beam>
         </note>
-      <note default-x="72.8" default-y="-100.71">
+      <note default-x="72.8" default-y="-99.35">
         <pitch>
           <step>G</step>
           <alter>-1</alter>
@@ -21522,7 +21501,7 @@
         <staff>2</staff>
         <beam number="1">continue</beam>
         </note>
-      <note default-x="102.95" default-y="-90.71">
+      <note default-x="102.95" default-y="-89.35">
         <pitch>
           <step>B</step>
           <alter>-1</alter>
@@ -21547,7 +21526,7 @@
           </direction-type>
         <staff>2</staff>
         </direction>
-      <note default-x="133.1" default-y="-105.71">
+      <note default-x="133.1" default-y="-104.35">
         <pitch>
           <step>F</step>
           <alter>-1</alter>
@@ -21560,7 +21539,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="133.1" default-y="-90.71">
+      <note default-x="133.1" default-y="-89.35">
         <chord/>
         <pitch>
           <step>B</step>
@@ -21573,7 +21552,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="193.41" default-y="-100.71">
+      <note default-x="193.41" default-y="-99.35">
         <pitch>
           <step>G</step>
           <alter>-1</alter>
@@ -21586,7 +21565,7 @@
         <staff>2</staff>
         <beam number="1">begin</beam>
         </note>
-      <note default-x="223.56" default-y="-115.71">
+      <note default-x="223.56" default-y="-114.35">
         <pitch>
           <step>D</step>
           <alter>-1</alter>
@@ -22638,7 +22617,7 @@
             <left-margin>0</left-margin>
             <right-margin>0</right-margin>
             </system-margins>
-          <system-distance>135.57</system-distance>
+          <system-distance>135.89</system-distance>
           </system-layout>
         <staff-layout number="2">
           <staff-distance>75.1</staff-distance>
@@ -23498,7 +23477,7 @@
             <left-margin>0</left-margin>
             <right-margin>0</right-margin>
             </system-margins>
-          <system-distance>135.57</system-distance>
+          <system-distance>135.89</system-distance>
           </system-layout>
         <staff-layout number="2">
           <staff-distance>65.9</staff-distance>
@@ -24284,7 +24263,7 @@
             <left-margin>0</left-margin>
             <right-margin>0</right-margin>
             </system-margins>
-          <system-distance>135.57</system-distance>
+          <system-distance>135.89</system-distance>
           </system-layout>
         <staff-layout number="2">
           <staff-distance>64.04</staff-distance>
